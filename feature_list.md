@@ -23,3 +23,7 @@ Carsat, is a Carmax clone, for selling and buying cars and read, post reviews.
 ## 5. Reviews
 * Logged in users can create review for cars.
 * Logged in users can rate a car that they are reviewed.
+
+## 6. Wishlist
+* Logged in users can add car for their wishlist.
+* Logged in users can add description to a car that they are added to wishlist.
