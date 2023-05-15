@@ -80,3 +80,18 @@
   * When I'm on any of my reviews:
     * I can select any of my reviews to delete from the car detail page.
       * So I can take back anything I have reviewed if I change my mind.
+
+## Wishlist
+*** Adding to wishlist
+* As an authorized user, I want to be able to add a car to a wishlist.
+  * When I'm on cars detail page:
+    * I can add a car to my wishlist and description to it.
+### Viewing wishlist
+* As a logged in user, I want to see my wishlist.
+  * When I'm on my wishlist page:
+    * I can see all of the cars that belong to this list.
+      * So that I can see a car and description to it.
+### Deleting Car from wishlist
+* As a logged in user, I want to be able to delete car from my wishlist.
+  * When I'm on my wishlist page:
+    * I can select any of my car to delete from the wishlist page.
