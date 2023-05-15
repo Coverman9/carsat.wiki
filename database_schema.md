@@ -42,3 +42,12 @@
 | review      | string    | not null                  |
 | stars       | datetime  | not null                  |
 
+## `wishlist`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| car_id      | integer   | not null, foreign key     |
+| description | string    |                           |
+
