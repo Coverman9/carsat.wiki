@@ -82,7 +82,7 @@
       * So I can take back anything I have reviewed if I change my mind.
 
 ## Wishlist
-*** Adding to wishlist
+### Adding to wishlist
 * As an authorized user, I want to be able to add a car to a wishlist.
   * When I'm on cars detail page:
     * I can add a car to my wishlist and description to it.
