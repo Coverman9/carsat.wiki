@@ -1,4 +1,5 @@
 # Database Schema
+![Screen Shot 2023-05-16 at 11 25 06 AM](https://github.com/Coverman9/carsat/assets/104224490/77dd3d16-18dd-4f38-9dbe-7a56dc8bb603)
 
 ## `users`
 
@@ -52,3 +53,12 @@
 | car_id      | integer   | not null, foreign key     |
 | description | string    |                           |
 
+## `test_drive`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| car_id      | integer   | not null, foreign key     |
+| start_date  | date      | not null                  |
+| end_date    | date      | not null                  |
