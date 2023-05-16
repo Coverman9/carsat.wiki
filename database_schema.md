@@ -20,9 +20,10 @@
 | make        | string    | not null                  |
 | type        | string    | not null                  |
 | year        | integer   | not null                  |
-| mileage     | integer   |                           |
+| mileage     | integer   | default="new"             |
 | price       | integer   | not null                  |
 | color       | string    | not null                  |
+| description | string    |                           |
 | created_at  | datetime  | not null                  |
 
 ## `images`
