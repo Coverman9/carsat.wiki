@@ -1,3 +1,8 @@
+## Login/Signup Modals
+
+![Screen Shot 2023-05-16 at 12 34 49 PM](https://github.com/Coverman9/carsat/assets/104224490/5c64bc23-390e-4406-a67d-cfa288d6797d)
+![Screen Shot 2023-05-16 at 12 35 02 PM](https://github.com/Coverman9/carsat/assets/104224490/e408b561-42a7-4115-b552-5e623cf48817)
+
 ## Main page
 
 ![Screen Shot 2023-05-16 at 11 54 48 AM](https://github.com/Coverman9/carsat/assets/104224490/9d2b65d3-9762-45c1-9516-e2b5f8ab0b3c)
@@ -8,7 +13,8 @@
 
 ## Car's reviews
 
-![Screen Shot 2023-05-16 at 11 55 10 AM](https://github.com/Coverman9/carsat/assets/104224490/2a2ee881-0150-4264-bc05-cc4425fe0fa9)
+![Screen Shot 2023-05-16 at 12 35 51 PM](https://github.com/Coverman9/carsat/assets/104224490/2b3f3eb5-8b3c-4c50-9996-47517bef0317)
+![Screen Shot 2023-05-16 at 12 36 10 PM](https://github.com/Coverman9/carsat/assets/104224490/60d68421-5d85-489c-bdb8-2916b818ea58)
 
 ## My wishlist
 
