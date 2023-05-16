@@ -70,7 +70,7 @@
   * When I'm on car detail page:
     * I can see all of the reviews that are belong to car.
       * So that I can see average rate of the car.
-*** Updating Reviews
+### Updating Reviews
 * As a logged in user, I want to be able to edit my review.
   * When I'm on any of my reviews: 
     * I can edit the review I have wrote to the car.
