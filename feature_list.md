@@ -29,7 +29,9 @@ Carsat, is a Carmax clone, for selling and buying cars and read, post reviews.
 * Logged in users can add description to a car that they are added to wishlist.
 
 # Bonus Features
- ##7. AWS Implementation
+ ## 7. AWS Implementation
 When submitting a car, logged in users can upload image files of approved file extensions.
- ##8. Search
+ ## 8. Search
 Logged in users can search other cars and view them.
+ ## 9. Changing language of website
+You will have 2-3 options to choose language for whole website
