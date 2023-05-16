@@ -14,22 +14,22 @@ Carsat, is a Carmax clone, for selling and buying cars and read, post reviews.
 * Logged in users can create their own cars for sale.
 * Logged in users can edit and delete info if their own cars.
 
-## 3. Searching - Cars
-* Logged in users can search cars by make, type, mileage, color, price and year
-
-## 4. Sorting - Cars
-* Logged in users can sort cars by price, year and mileage.
-
-## 5. Reviews
+## 3. Reviews
 * Logged in users can create review for cars.
 * Logged in users can rate a car that they are reviewed.
 * Logged in users can update review for cars.
 * Logged in users can delete review for cars.
 
-## 6. Wishlist
+## 4. Wishlist
 * Logged in users can add car for their wishlist.
 * Logged in users can add description to a car that they are added to wishlist.
 * Logged in users can remove car from their wishlist.
+
+## 5. Searching - Cars
+* Logged in users can search cars by make, type, mileage, color, price and year
+
+## 6. Sorting - Cars
+* Logged in users can sort cars by price, year and mileage.
 
 # Bonus Features
  ## 7. AWS Implementation
