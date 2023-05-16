@@ -63,7 +63,7 @@
 ### Create Review
 * As an authorized user, I want to be able to create a review and rate cars.
   * When I'm on car detail page:
-    * I can create a review and to a car.
+    * I can create a review to a car.
     * I can rate this car.
 ### Viewing Reviews
 * As a logged in user, I want to see the reviews of the car by other users.
@@ -95,3 +95,21 @@
 * As a logged in user, I want to be able to delete car from my wishlist.
   * When I'm on my wishlist page:
     * I can select any of my car to delete from the wishlist page.
+
+## Test drive
+### Create appointment for test drive
+* As an authorized user, I want to be able to create an appointment for test drive specific car.
+  * When I'm on car detail page:
+    * I can create an appointment to a car by choosing date.
+### Viewing my test drive
+* As a logged in user, I want to see the test drives for the car.
+  * When I'm on my test drives page:
+    * I can see all of the test drives that are belongs to me.
+### Updating test drives
+* As a logged in user, I want to be able to edit my test drives by changing dates.
+  * When I'm on my test drives page:
+    * I can change dates for car test drive.
+### Deleting test drives
+* As a logged in user, I want to be able to remove my test drive.
+  * When I'm on my test drives page:
+    * I can select any of my test drives to delete from the test drive detail page.
